@@ -230,12 +230,12 @@ export const skillGroups = [
   },
   {
     title: 'Languages',
-    items: ['Java', 'JavaScript', 'C/C++', 'SQL', 'HTML/CSS'],
+    items: ['Python (learning)', 'Java', 'JavaScript', 'C/C++', 'SQL', 'HTML/CSS'],
   },
   {
     title: 'Frameworks and Libraries',
     items: [
-      'Spring Boot Web',
+      'FastAPI (learning)', 'pandas (learning)', 'LangChain (learning)', 'LangGraph (learning)', 'Spring Boot Web',
       'React.js',
       'KnockoutJS',
       'Node.js',
@@ -245,7 +245,7 @@ export const skillGroups = [
   {
     title: 'Tools and Platforms',
     items: [
-      'Git',
+      'Jupyter (learning)', 'Ollama (learning)', 'OpenAI API (learning)', 'Git',
       'SVN',
       'IntelliJ',
       'Eclipse',
@@ -257,12 +257,12 @@ export const skillGroups = [
   },
   {
     title: 'Databases',
-    items: ['MySQL', 'PostgreSQL', 'MongoDB'],
+    items: ['Chroma (learning)', 'pgvector (learning)', 'MySQL', 'PostgreSQL', 'MongoDB'],
   },
   {
     title: 'Core Skills',
     items: [
-      'REST API Integration',
+      'Python automation (learning)', 'RAG (learning)', 'LLM evaluation (learning)', 'Agent tool calling (learning)', 'REST API Integration',
       'AJAX',
       'JSON',
       'WebSockets',
