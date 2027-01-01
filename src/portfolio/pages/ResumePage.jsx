@@ -19,7 +19,7 @@ function ResumePage() {
       <SectionHeading
         description="Download the current PDF resume or skim the core strengths, focus areas, and links that shape the portfolio story."
         eyebrow="Resume"
-        title="Resume highlights for enterprise and React-focused roles"
+        title="Enterprise software experience & current AI focus"
       />
 
       <div className={cx(panelClassName, 'grid gap-6 p-6')}>

@@ -76,12 +76,12 @@ function ProjectsPage() {
   return (
     <PageSection>
       <SectionHeading
-        description="A focused view of client delivery and hands-on product work across enterprise frontends, middleware integrations, APIs, and live React-based application design."
+        description="Explore my work on trade finance, payments, and validation at Oracle Financial Services, alongside a personal React app you can try."
         eyebrow="Project highlights"
-        title="Enterprise modules, banking workflows, and live React product work"
+        title="Banking case studies & personal projects"
       />
 
-      <div className="mb-5 flex flex-wrap gap-3" role="tablist" aria-label="Project filters">
+      <div className="mb-5 flex flex-wrap gap-3" role="group" aria-label="Project filters">
         {projectFilters.map((filter) => (
           <button
             key={filter}

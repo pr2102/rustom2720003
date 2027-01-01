@@ -144,11 +144,11 @@ function OverviewPage() {
 
       <PageSection className="grid items-start gap-8 pt-3 lg:grid-cols-[minmax(0,1.08fr)_minmax(320px,0.92fr)]">
         <div className="flex min-w-0 flex-col gap-6">
-          <p className="ai-home-label"><Sparkles size={15} /> FULL STACK ENGINEERING / AI EXPLORATION</p>
+          <p className="ai-home-label"><Sparkles size={15} /> ENTERPRISE SOFTWARE / APPLIED AI</p>
           <p className="max-w-4xl bg-[image:var(--portfolio-kicker-gradient)] bg-clip-text font-mono text-[1.03rem] font-black uppercase tracking-[0.22em] text-transparent sm:text-[1.14rem]">
             {profile.title} | {profile.company} | {profile.location}
           </p>
-          <h1 className="portfolio-headline-glow max-w-[11ch] font-display text-[clamp(3.35rem,6.5vw,5.9rem)] font-black leading-[0.88] tracking-[-0.07em] max-lg:max-w-none">
+          <h1 className="portfolio-headline-glow max-w-[15ch] font-display text-[clamp(3.35rem,6.5vw,5.9rem)] font-black leading-[0.88] tracking-[-0.07em] max-lg:max-w-none">
             {profile.heroTitle}
           </h1>
           <p className="portfolio-copy-justified max-w-[44rem] text-[1.08rem] font-medium leading-9 text-ink">
@@ -273,7 +273,7 @@ function OverviewPage() {
         <SectionHeading
           description={profile.intro}
           eyebrow="Professional snapshot"
-          title="How I build React-friendly enterprise products"
+          title="Enterprise engineering experience"
         />
 
         <div className="grid gap-5 lg:grid-cols-3 lg:gap-6">

@@ -6,8 +6,7 @@ import {
   skillGroups,
 } from './portfolioData'
 
-const STATIC_RESUME_FILE_NAME = 'Rustom-Singh-Yadav-Resume.pdf'
-const STATIC_RESUME_URL = `${import.meta.env.BASE_URL}resume/${STATIC_RESUME_FILE_NAME}`
+const RESUME_FILE_NAME = 'Rustom-Singh-Yadav-Resume.pdf'
 const PDF_PAGE_WIDTH = 595.28
 const PDF_PAGE_HEIGHT = 841.89
 const PDF_MARGIN_X = 48
@@ -366,7 +365,7 @@ function buildPdfBlob() {
   return new Blob([pdf], { type: 'application/pdf' })
 }
 
-function triggerDownload(url, fileName = STATIC_RESUME_FILE_NAME) {
+function triggerDownload(url, fileName = RESUME_FILE_NAME) {
   const anchor = document.createElement('a')
 
   anchor.href = url
@@ -376,32 +375,7 @@ function triggerDownload(url, fileName = STATIC_RESUME_FILE_NAME) {
   anchor.remove()
 }
 
-async function downloadAttachedResume() {
-  try {
-    const response = await fetch(STATIC_RESUME_URL, {
-      cache: 'no-store',
-      method: 'HEAD',
-    })
-
-    if (!response.ok) {
-      return false
-    }
-
-    triggerDownload(STATIC_RESUME_URL)
-
-    return true
-  } catch {
-    return false
-  }
-}
-
-export async function downloadResume() {
-  const hasAttachedResume = await downloadAttachedResume()
-
-  if (hasAttachedResume) {
-    return
-  }
-
+export function downloadResume() {
   const resumeBlob = buildPdfBlob()
   const url = URL.createObjectURL(resumeBlob)
 
