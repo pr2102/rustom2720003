@@ -27,9 +27,9 @@ function ContactPage() {
   return (
     <PageSection className="pb-10">
       <SectionHeading
-        description="Reach out to discuss Python automation, applied Generative AI, or enterprise software roles."
+        description="I welcome conversations about Python automation, language model evaluation and AI agents that ask for human approval before acting."
         eyebrow="Contact"
-        title="Connect about Python, AI & enterprise software"
+        title="Let’s talk Python, GenAI & Agentic AI"
       />
 
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">

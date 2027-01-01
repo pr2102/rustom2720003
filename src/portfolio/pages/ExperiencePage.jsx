@@ -7,9 +7,9 @@ function ExperiencePage() {
   return (
     <PageSection>
       <SectionHeading
-        description="Experience across enterprise banking systems, React-friendly frontend delivery, and collaborative engineering leadership."
+        description="At Oracle Financial Services, I build and test trade finance and payment workflows. That work shapes how I approach validation and human review as I study Python, GenAI and Agentic AI."
         eyebrow="Career journey"
-        title="Growing from implementation-focused engineer to trusted module owner"
+        title="From developer to module owner at Oracle"
       />
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1.18fr)_minmax(320px,0.82fr)]">

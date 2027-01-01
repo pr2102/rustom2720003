@@ -76,7 +76,7 @@ function ProjectsPage() {
   return (
     <PageSection>
       <SectionHeading
-        description="Explore my work on trade finance, payments, and validation at Oracle Financial Services, alongside a personal React app you can try."
+        description="These Oracle banking projects and my React task board show the API integration, validation and workflow design skills I’m applying as I learn Python, GenAI and Agentic AI."
         eyebrow="Project highlights"
         title="Banking case studies & personal projects"
       />

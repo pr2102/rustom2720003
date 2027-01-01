@@ -33,14 +33,14 @@ export const profile = {
   photoFallbackSrc: profilePhotoFallbackUrl,
   photoAlt: 'Profile photo of Rustom Singh Yadav',
   profileBannerDescription:
-    'Oracle Financial Services developer working in digital banking, with a focus on Python automation and Generative AI.',
-  heroTitle: 'Python Automation & Generative AI',
+    'Oracle Financial Services developer working in digital banking, with a focus on Python automation, Generative AI and Agentic AI.',
+  heroTitle: 'Python Automation, GenAI & Agentic AI',
   heroDescription:
-    'I develop banking workflows at Oracle Financial Services, with experience in trade finance, payments, and API integrations. My current focus is Python automation and Generative AI for workflows where validation and human review matter.',
+    'I develop banking workflows at Oracle Financial Services, with experience in trade finance, payments, and API integrations. My current focus is Python automation, Generative AI and Agentic AI for workflows where validation and human review matter.',
   overview:
-    'Enterprise software developer with around four years of experience at Oracle Financial Services. My work spans trade finance and payment workflows, frontend and middleware development with OBDX and Java, and REST API integration. I am developing skills in Python automation and exploring how language models can support enterprise workflows with validation and human review.',
+    'Enterprise software developer with around four years of experience at Oracle Financial Services. My work spans trade finance and payment workflows, frontend and middleware development with OBDX and Java, and REST API integration. I am developing skills in Python automation, Generative AI and Agentic AI. I study how agents can support enterprise workflows with validation and human review.',
   intro:
-    'I bring experience in digital banking, REST integrations, and workflow validation to my study of enterprise automation with Python and Generative AI.',
+    'I bring experience in digital banking, REST integrations, and workflow validation to my study of enterprise automation with Python, Generative AI and Agentic AI.',
 }
 
 export const navigationLinks = [
@@ -78,7 +78,7 @@ export const heroStats = [
 export const focusAreas = [
   'Python scripting and API integration',
   'Prompt design and structured model outputs',
-  'Input validation and human review',
+  'Agent tool calls and human approval',
 ]
 
 export const strengths = [
@@ -100,10 +100,10 @@ export const strengths = [
 ]
 
 export const currentFocus = {
-  title: 'Python and GenAI for enterprise workflows',
+  title: 'Python, GenAI and Agentic AI in banking',
   summary:
-    'I’m developing my Python automation skills and exploring how language models can assist with document and exception-handling workflows.',
-  tags: ['Python', 'Generative AI', 'Workflow automation'],
+    'I’m developing my Python automation skills and exploring how AI agents can use tools and request human review in document and exception-handling workflows.',
+  tags: ['Python', 'Generative AI', 'Agentic AI'],
   points: [
     'My banking work informs where I would add validation and when I would send an output for review.',
   ],
@@ -217,15 +217,15 @@ export const projects = [
 
 export const skillGroups = [
   {
-    title: 'Python & Generative AI (Current Focus)',
+    title: 'Python, GenAI & Agentic AI (Current Focus)',
     items: [
       'Python scripting fundamentals',
       'AI-assisted development',
       'Prompt design & iteration',
-      'Context-driven code exploration',
+      'Agent planning and tool calling',
       'Human-reviewed AI output',
       'Generative AI fundamentals (learning)',
-      'LLM integration patterns (exploring)',
+      'Structured outputs and validation',
     ],
   },
   {
@@ -302,7 +302,7 @@ export const resumeColumns = [
     title: 'Career focus',
     items: [
       'Enterprise software development at Oracle Financial Services.',
-      'Current focus on Python automation, Generative AI, and human-reviewed workflows.',
+      'Current focus on Python automation, GenAI, and Agentic AI.',
       'Comfortable owning features across implementation, review, release, and optimization cycles.',
     ],
   },

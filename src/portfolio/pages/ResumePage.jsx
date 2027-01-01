@@ -17,9 +17,9 @@ function ResumePage() {
   return (
     <PageSection>
       <SectionHeading
-        description="Download the current PDF resume or skim the core strengths, focus areas, and links that shape the portfolio story."
+        description="Download my PDF for details on my Oracle roles, banking projects and the automation skills I’m developing."
         eyebrow="Resume"
-        title="Enterprise software experience & current AI focus"
+        title="Oracle experience and my focus on Python, GenAI & Agentic AI"
       />
 
       <div className={cx(panelClassName, 'grid gap-6 p-6')}>
