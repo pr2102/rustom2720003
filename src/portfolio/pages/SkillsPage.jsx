@@ -7,9 +7,9 @@ function SkillsPage() {
   return (
     <PageSection>
       <SectionHeading
-        description="Enterprise engineering foundations, modern React delivery, and a growing AI toolkit. AI topics below reflect exploration and learning, not claimed production AI deployments."
+        description="My current study focuses on Python automation and Generative AI. My enterprise experience includes OBDX, Java, REST APIs, testing, and frontend development."
         eyebrow="Technical toolkit"
-        title="Engineering foundations. An AI-curious mindset."
+        title="Python, Generative AI & enterprise engineering"
       />
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1.18fr)_minmax(320px,0.82fr)]">

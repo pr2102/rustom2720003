@@ -27,9 +27,9 @@ function ContactPage() {
   return (
     <PageSection className="pb-10">
       <SectionHeading
-        description="Reach out for React, enterprise frontend, or product-focused opportunities. Email, phone, LinkedIn, website, and resume are all connected here."
+        description="Reach out to discuss Python automation, applied Generative AI, or enterprise software roles."
         eyebrow="Contact"
-        title="Available for React, enterprise web, and full-stack product work"
+        title="Connect about Python, AI & enterprise software"
       />
 
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">

@@ -1,5 +1,5 @@
 const advancedTaskAppUrl = `${import.meta.env.BASE_URL}advanced-task-productivity-app/`
-const portfolioWebsiteUrl = 'https://rustom2720003.github.io/rustom2720003/'
+const portfolioWebsiteUrl = 'https://pr2102.github.io/rustom2720003/'
 const profilePhotos = [
   {
     src: `${import.meta.env.BASE_URL}profile/Rustom_Profile3.png`,
@@ -14,7 +14,7 @@ const whatsappUrl = `https://wa.me/918318054003?text=${whatsappMessage}`
 
 export const profile = {
   name: 'Rustom Singh Yadav',
-  title: 'Full Stack Developer',
+  title: 'Enterprise Software Developer',
   company: 'Oracle Financial Services Software Ltd.',
   experience: 'Close to 4 years',
   location: 'Pune, India',
@@ -26,21 +26,21 @@ export const profile = {
   emailHref: 'mailto:rustom2720003@gmail.com',
   linkedinDisplay: 'linkedin.com/in/rustom-singh-yadav-9a717a173',
   linkedinUrl: 'https://www.linkedin.com/in/rustom-singh-yadav-9a717a173/',
-  websiteDisplay: 'rustom2720003.github.io/rustom2720003',
+  websiteDisplay: 'pr2102.github.io/rustom2720003',
   websiteUrl: portfolioWebsiteUrl,
   photoSrc: profilePhotos[0].src,
   photoGallery: profilePhotos,
   photoFallbackSrc: profilePhotoFallbackUrl,
   photoAlt: 'Profile photo of Rustom Singh Yadav',
   profileBannerDescription:
-    'React-focused full stack developer building enterprise interfaces, live product demos, and polished user experiences backed by clean integrations.',
-  heroTitle: 'Human-led engineering. AI-powered possibilities.',
+    'Oracle Financial Services developer working in digital banking, with a focus on Python automation and Generative AI.',
+  heroTitle: 'Python Automation & Generative AI',
   heroDescription:
-    'I build React interfaces and reliable enterprise workflows, while exploring how generative AI can accelerate the journey from a thoughtful idea to a well-tested product.',
+    'I develop banking workflows at Oracle Financial Services, with experience in trade finance, payments, and API integrations. My current focus is Python automation and Generative AI for workflows where validation and human review matter.',
   overview:
-    'Full Stack Developer with close to 4 years of experience building React-driven interfaces, enterprise banking modules, and scalable web applications using OBDX, Java, and modern frontend technologies. Skilled in component-based UI development, reusable frontend architecture, REST API integration, and designing secure, maintainable systems in Agile and Scrum environments.',
+    'Enterprise software developer with around four years of experience at Oracle Financial Services. My work spans trade finance and payment workflows, frontend and middleware development with OBDX and Java, and REST API integration. I am developing skills in Python automation and exploring how language models can support enterprise workflows with validation and human review.',
   intro:
-    'Shipping React-friendly interfaces, clean integrations, and polished user experiences across enterprise banking systems and modern product builds.',
+    'I bring experience in digital banking, REST integrations, and workflow validation to my study of enterprise automation with Python and Generative AI.',
 }
 
 export const navigationLinks = [
@@ -70,15 +70,15 @@ export const heroStats = [
   },
   {
     value: '1',
-    label: 'Full-stack product',
-    detail: 'React, Spring Boot, and MySQL showcase app',
+    label: 'Live React demo',
+    detail: 'Advanced Task Productivity App',
   },
 ]
 
 export const focusAreas = [
-  'Reusable React components, routed pages, and maintainable UI architecture',
-  'REST API integration, Java middleware, and validation-driven enterprise modules',
-  'Responsive design, performance tuning, and production-ready delivery',
+  'Python scripting and API integration',
+  'Prompt design and structured model outputs',
+  'Input validation and human review',
 ]
 
 export const strengths = [
@@ -100,14 +100,12 @@ export const strengths = [
 ]
 
 export const currentFocus = {
-  title: 'ADCB Trade module delivery across OBDX workflows',
+  title: 'Python and GenAI for enterprise workflows',
   summary:
-    'Currently contributing across ADCB Trade modules in OBDX 22.2.5, building and refining customer-facing journeys, validation layers, and secure integrations with Java and KnockoutJS.',
-  tags: ['ADCB Trade', 'Cross-module delivery', 'Secure integrations'],
+    'I’m developing my Python automation skills and exploring how language models can assist with document and exception-handling workflows.',
+  tags: ['Python', 'Generative AI', 'Workflow automation'],
   points: [
-    'Works across multiple trade modules instead of a single isolated workflow.',
-    'Handles UI customization, validations, API integration, and backend coordination for reliable delivery.',
-    'Focuses on usability, performance, maintainability, and compliance across releases.',
+    'My banking work informs where I would add validation and when I would send an output for review.',
   ],
 }
 
@@ -118,11 +116,11 @@ export const experience = [
     location: 'Pune, India',
     period: 'Sep 2024 - Present',
     summary:
-      'Driving scalable module delivery while taking ownership of design quality, end-to-end execution, and better engineering practices.',
+      'Develops and customizes OBDX trade finance workflows, with responsibility for implementation, review, and handoff.',
     highlights: [
-      'Delivered high-quality, scalable solutions while owning modules from implementation through handoff.',
-      'Led code reviews and mentorship sessions that helped junior developers adopt stronger coding practices.',
-      'Worked across teams to improve system design, deployment efficiency, performance, and reliability.',
+      'Worked across ADCB Trade modules, implementing customer-facing workflows, data validation, and Java REST API integrations.',
+      'Led code reviews and mentored junior developers.',
+      'Coordinated frontend and backend changes with other teams through testing and release handoff.',
     ],
   },
   {
@@ -131,11 +129,11 @@ export const experience = [
     location: 'Pune, India',
     period: 'Aug 2022 - Aug 2024',
     summary:
-      'Enhanced front-end and middleware capabilities for banking applications with a strong focus on responsiveness, maintainability, and integration quality.',
+      'Developed frontend and middleware features for digital banking applications.',
     highlights: [
-      'Enhanced front-end and middleware using OBDX, Java, and KnockoutJS to improve reliability, responsiveness, and user satisfaction.',
-      'Built custom modules for payments, dashboards, and data validation with seamless REST API integration.',
-      'Refactored legacy code with cross-functional teams, reducing defects and making future enhancements easier to deliver.',
+      'Implemented frontend and middleware changes using OBDX, Java, and KnockoutJS.',
+      'Built payments and dashboard modules and integrated REST APIs for data validation.',
+      'Refactored legacy code with cross-functional teams to support future enhancements.',
     ],
   },
 ]
@@ -153,14 +151,13 @@ export const projectFilters = [
   'Banking Platforms',
   'API Integration',
   'Leadership',
-  'Full Stack',
   'React Product',
 ]
 
 export const projects = [
   {
     name: 'Abu Dhabi Commercial Bank (ADCB) - Trade LC Module',
-    client: 'ADCB Trade',
+    client: 'Oracle client delivery / ADCB',
     period: 'Jan 2025 - Present',
     stack: ['OBDX 22.2.5', 'Java', 'KnockoutJS', 'JavaScript', 'REST APIs'],
     filters: ['Banking Platforms', 'API Integration'],
@@ -175,7 +172,7 @@ export const projects = [
   },
   {
     name: 'Qatar National Bank (QNB) - UI Rebranding and Modules',
-    client: 'QNB',
+    client: 'Oracle client delivery / QNB',
     period: 'Jul 2024 - Dec 2024',
     stack: ['Java', 'OBDX', 'JavaScript', 'HTML', 'CSS'],
     filters: ['Banking Platforms', 'Leadership'],
@@ -189,7 +186,7 @@ export const projects = [
   },
   {
     name: 'Barclays - DDS, Bulk, and IBAN Converter',
-    client: 'Barclays',
+    client: 'Oracle client delivery / Barclays',
     period: 'Feb 2023 - Feb 2024',
     stack: ['OBDX', 'Java', 'JavaScript', 'KnockoutJS', 'Validation APIs'],
     filters: ['Banking Platforms', 'API Integration'],
@@ -203,7 +200,7 @@ export const projects = [
   },
   {
     name: 'Advanced Task Productivity App',
-    client: 'React Product Project',
+    client: 'Personal React project',
     period: 'Live Demo',
     stack: ['React.js', 'Vite', 'CSS Modules', 'localStorage', 'Lucide React'],
     filters: ['React Product'],
@@ -220,8 +217,9 @@ export const projects = [
 
 export const skillGroups = [
   {
-    title: 'AI Exploration & Developer Workflows',
+    title: 'Python & Generative AI (Current Focus)',
     items: [
+      'Python scripting fundamentals',
       'AI-assisted development',
       'Prompt design & iteration',
       'Context-driven code exploration',
@@ -232,7 +230,7 @@ export const skillGroups = [
   },
   {
     title: 'Languages',
-    items: ['Java', 'JavaScript', 'Python', 'C/C++', 'SQL', 'HTML/CSS'],
+    items: ['Java', 'JavaScript', 'C/C++', 'SQL', 'HTML/CSS'],
   },
   {
     title: 'Frameworks and Libraries',
@@ -303,8 +301,8 @@ export const resumeColumns = [
   {
     title: 'Career focus',
     items: [
-      'React-focused Full Stack Developer for banking and enterprise delivery.',
-      'Strong in reusable UI architecture, API integration, and maintainable module design.',
+      'Enterprise software development at Oracle Financial Services.',
+      'Current focus on Python automation, Generative AI, and human-reviewed workflows.',
       'Comfortable owning features across implementation, review, release, and optimization cycles.',
     ],
   },
