@@ -224,18 +224,18 @@ export const skillGroups = [
       'Prompt design & iteration',
       'Agent planning and tool calling',
       'Human-reviewed AI output',
-      'Generative AI fundamentals (learning)',
+      'Generative AI fundamentals',
       'Structured outputs and validation',
     ],
   },
   {
     title: 'Languages',
-    items: ['Python (learning)', 'Java', 'JavaScript', 'C/C++', 'SQL', 'HTML/CSS'],
+    items: ['Python', 'Java', 'JavaScript', 'C/C++', 'SQL', 'HTML/CSS'],
   },
   {
     title: 'Frameworks and Libraries',
     items: [
-      'FastAPI (learning)', 'pandas (learning)', 'LangChain (learning)', 'LangGraph (learning)', 'Spring Boot Web',
+      'FastAPI', 'pandas', 'LangChain', 'LangGraph', 'Spring Boot Web',
       'React.js',
       'KnockoutJS',
       'Node.js',
@@ -245,7 +245,7 @@ export const skillGroups = [
   {
     title: 'Tools and Platforms',
     items: [
-      'Jupyter (learning)', 'Ollama (learning)', 'OpenAI API (learning)', 'Git',
+      'Jupyter', 'Ollama', 'OpenAI API', 'Git',
       'SVN',
       'IntelliJ',
       'Eclipse',
@@ -257,12 +257,12 @@ export const skillGroups = [
   },
   {
     title: 'Databases',
-    items: ['Chroma (learning)', 'pgvector (learning)', 'MySQL', 'PostgreSQL', 'MongoDB'],
+    items: ['Chroma', 'pgvector', 'MySQL', 'PostgreSQL', 'MongoDB'],
   },
   {
     title: 'Core Skills',
     items: [
-      'Python automation (learning)', 'RAG (learning)', 'LLM evaluation (learning)', 'Agent tool calling (learning)', 'REST API Integration',
+      'Python automation', 'RAG', 'LLM evaluation', 'Agent tool calling', 'REST API Integration',
       'AJAX',
       'JSON',
       'WebSockets',
